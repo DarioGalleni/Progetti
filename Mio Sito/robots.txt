@@ -18,6 +18,7 @@ Disallow: /beach/
 Disallow: /trav/
 Disallow: /gemma/
 Disallow: /prova/
+Disallow: /ticket/
 # Sitemap location
 Sitemap: https://dariux87.it/sitemap.xml
 
