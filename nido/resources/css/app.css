@@ -1,0 +1,79 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+/* Tema Asilo Nido Moderno (palette naturale salvia, sabbia e terracotta) via variabili Bootstrap 5 */
+:root {
+    --bs-body-bg: #faf7f2;
+    --bs-body-color: #2c3531;
+    --bs-primary: #4a7c6f;
+    --bs-primary-rgb: 74, 124, 111;
+    --bs-link-color: #3b6459;
+    --bs-link-hover-color: #2c4c43;
+    --bs-tertiary-bg: #f4efe6;
+    --bs-border-color: #e6dfd5;
+    --nido-terracotta: #c47457;
+    --nido-sage-soft: #e7f0ed;
+}
+
+.btn-primary {
+    --bs-btn-bg: #4a7c6f;
+    --bs-btn-border-color: #4a7c6f;
+    --bs-btn-hover-bg: #3b6459;
+    --bs-btn-hover-border-color: #3b6459;
+    --bs-btn-active-bg: #31544a;
+    --bs-btn-active-border-color: #31544a;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: #3b6459;
+    --bs-btn-border-color: #4a7c6f;
+    --bs-btn-hover-bg: #4a7c6f;
+    --bs-btn-hover-border-color: #4a7c6f;
+    --bs-btn-active-bg: #3b6459;
+    --bs-btn-active-border-color: #3b6459;
+}
+
+.bg-nido-sage {
+    background-color: var(--nido-sage-soft) !important;
+    color: #2f554b !important;
+}
+
+.bg-nido-terracotta {
+    background-color: var(--nido-terracotta) !important;
+    color: #ffffff !important;
+}
+
+.text-nido-terracotta {
+    color: var(--nido-terracotta) !important;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: var(--nido-sage-soft);
+    color: #2c3531;
+}
+
+/* Indicatori stato presenza */
+.nido-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+    vertical-align: middle;
+    flex-shrink: 0;
+}
+
+.nido-dot-green {
+    background-color: #2e8b57;
+}
+
+.nido-dot-red {
+    background-color: #c94a4a;
+}
+
+.nido-dot-black {
+    background-color: #334155;
+}
+
+.nido-dot-empty {
+    background-color: #cbd5e1;
+}

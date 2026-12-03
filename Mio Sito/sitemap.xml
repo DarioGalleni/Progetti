@@ -2,16 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     <!-- Homepage -->
-    <!-- Homepage -->
     <url>
         <loc>https://dariux87.it/</loc>
-        <lastmod>2026-03-23</lastmod>
+        <lastmod>2026-12-03</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
         <image:image>
             <image:loc>https://dariux87.it/assets/imgs/man_2.jpeg</image:loc>
             <image:title>Dario Galleni - Creazione Siti Web Versilia</image:title>
             <image:caption>Realizzazione siti internet e gestionali a Lido di Camaiore e Viareggio</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://dariux87.it/assets/imgs/nido.jpg</image:loc>
+            <image:title>Gestionale Asilo Nido</image:title>
+            <image:caption>Sistema gestionale completo per asili nido: gestione assenze, pagamenti, pasti e registro del sonno</image:caption>
         </image:image>
     </url>
 

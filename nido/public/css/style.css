@@ -1,0 +1,299 @@
+:root {
+    --nido-bg: #fffdf7;
+    --nido-bg-accent: #fff5e4;
+    --nido-coral: #ff7a59;
+    --nido-coral-dark: #e86240;
+    --nido-coral-soft: #ffe8e1;
+    --nido-sky: #4ea8de;
+    --nido-sky-dark: #328bc0;
+    --nido-sky-soft: #e3f4fc;
+    --nido-mint: #40b883;
+    --nido-mint-soft: #e1f8ee;
+    --nido-sunny: #ffd166;
+    --nido-sunny-soft: #fff6db;
+    --nido-lavender: #9b7ede;
+    --nido-lavender-soft: #f1ebfc;
+    --nido-text: #2f3e46;
+    --nido-muted: #6c7a89;
+    --nido-border: #f0e6d2;
+}
+
+body {
+    font-family: 'Nunito', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--nido-bg);
+    background-image:
+        radial-gradient(circle at 12% 18%, rgba(255, 209, 102, 0.16) 0%, transparent 25%),
+        radial-gradient(circle at 88% 14%, rgba(78, 168, 222, 0.14) 0%, transparent 28%),
+        radial-gradient(circle at 85% 85%, rgba(255, 122, 89, 0.12) 0%, transparent 26%);
+    color: var(--nido-text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar Stile Asilo Nido */
+.nido-navbar {
+    background: linear-gradient(135deg, #ffffff 0%, #fff9ec 100%);
+    border-bottom: 3px solid var(--nido-sunny);
+    box-shadow: 0 6px 20px rgba(255, 122, 89, 0.08);
+    padding: 0.75rem 0;
+}
+
+.nido-brand {
+    font-weight: 800;
+    font-size: 1.45rem;
+    color: var(--nido-text) !important;
+    letter-spacing: -0.3px;
+}
+
+.nido-brand-logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, var(--nido-coral) 0%, var(--nido-sunny) 100%);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+    box-shadow: 0 4px 12px rgba(255, 122, 89, 0.3);
+}
+
+.nido-nav-link {
+    font-weight: 700;
+    color: var(--nido-text) !important;
+    border-radius: 50rem;
+    padding: 0.5rem 1.15rem !important;
+    transition: all 0.2s ease;
+}
+
+.nido-nav-link:hover,
+.nido-nav-link.active {
+    background-color: var(--nido-sky-soft);
+    color: var(--nido-sky-dark) !important;
+}
+
+/* Bottoni giocosi e arrotondati */
+.btn-nido-primary {
+    background: linear-gradient(135deg, var(--nido-coral) 0%, #ff9270 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 50rem;
+    font-weight: 700;
+    padding: 0.6rem 1.45rem;
+    box-shadow: 0 4px 14px rgba(255, 122, 89, 0.3);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, color 0.15s ease;
+}
+
+.btn-nido-primary:hover,
+.btn-nido-primary:focus {
+    background: linear-gradient(135deg, var(--nido-coral-dark) 0%, var(--nido-coral) 100%);
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(255, 122, 89, 0.4);
+}
+
+.btn-nido-sky {
+    background-color: var(--nido-sky-soft);
+    color: var(--nido-sky-dark);
+    border: 1px solid rgba(78, 168, 222, 0.25);
+    border-radius: 50rem;
+    font-weight: 700;
+    padding: 0.45rem 1.1rem;
+    transition: all 0.15s ease;
+}
+
+.btn-nido-sky:hover {
+    background-color: var(--nido-sky);
+    color: #ffffff;
+}
+
+.btn-nido-sunny {
+    background-color: var(--nido-sunny-soft);
+    color: #b57c00;
+    border: 1px solid rgba(255, 209, 102, 0.5);
+    border-radius: 50rem;
+    font-weight: 700;
+    padding: 0.45rem 1.1rem;
+    transition: all 0.15s ease;
+}
+
+.btn-nido-sunny:hover {
+    background-color: var(--nido-sunny);
+    color: #5c3f00;
+}
+
+.btn-nido-danger {
+    background-color: #ffe8ea;
+    color: #d93848;
+    border: 1px solid rgba(217, 56, 72, 0.2);
+    border-radius: 50rem;
+    font-weight: 700;
+    padding: 0.45rem 1.1rem;
+    transition: all 0.15s ease;
+}
+
+.btn-nido-danger:hover {
+    background-color: #d93848;
+    color: #ffffff;
+}
+
+/* Card & Contenitori */
+.nido-card {
+    background: #ffffff;
+    border: 2px solid var(--nido-border);
+    border-radius: 1.5rem;
+    box-shadow: 0 12px 30px rgba(47, 62, 70, 0.05);
+    overflow: hidden;
+}
+
+.nido-card-header-coral {
+    background: linear-gradient(135deg, var(--nido-coral-soft) 0%, #fff5f2 100%);
+    border-bottom: 2px dashed rgba(255, 122, 89, 0.25);
+    padding: 1.35rem 1.75rem;
+}
+
+.nido-card-header-sky {
+    background: linear-gradient(135deg, var(--nido-sky-soft) 0%, #f2faff 100%);
+    border-bottom: 2px dashed rgba(78, 168, 222, 0.25);
+    padding: 1.35rem 1.75rem;
+}
+
+.nido-card-header-mint {
+    background: linear-gradient(135deg, var(--nido-mint-soft) 0%, #f4fdf9 100%);
+    border-bottom: 2px dashed rgba(64, 184, 131, 0.25);
+    padding: 1.35rem 1.75rem;
+}
+
+/* Hero Banner */
+.nido-hero {
+    background: linear-gradient(135deg, #fff5e4 0%, #e3f4fc 55%, #ffe8e1 100%);
+    border: 2px solid #f3e5ab;
+    border-radius: 1.75rem;
+    padding: 2rem 2.25rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.nido-stat-pill {
+    background: #ffffff;
+    border: 2px solid var(--nido-border);
+    border-radius: 1.25rem;
+    padding: 1rem 1.35rem;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.03);
+}
+
+/* Form Input Stile Asilo */
+.nido-label {
+    font-weight: 700;
+    color: var(--nido-text);
+    font-size: 0.95rem;
+    margin-bottom: 0.4rem;
+}
+
+.nido-input {
+    border: 2px solid #e6dec8;
+    border-radius: 0.9rem;
+    padding: 0.65rem 1rem;
+    font-size: 1rem;
+    background-color: #fffefb;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nido-input:focus {
+    border-color: var(--nido-sky);
+    box-shadow: 0 0 0 0.25rem rgba(78, 168, 222, 0.18);
+    background-color: #ffffff;
+}
+
+/* Paragrafo Età Dinamica (accanto alla data di nascita) */
+.nido-age-paragraph {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background: linear-gradient(135deg, var(--nido-mint-soft) 0%, var(--nido-sunny-soft) 100%);
+    color: #1f6e4c;
+    border: 2px solid rgba(64, 184, 131, 0.35);
+    border-radius: 50rem;
+    padding: 0.4rem 1.05rem;
+    font-weight: 800;
+    font-size: 0.95rem;
+}
+
+/* Avatar Iniziali Bambino */
+.nido-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 16px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1.15rem;
+    color: #ffffff;
+    background: linear-gradient(135deg, var(--nido-sky) 0%, var(--nido-lavender) 100%);
+    box-shadow: 0 4px 10px rgba(78, 168, 222, 0.25);
+    flex-shrink: 0;
+}
+
+.nido-avatar-lg {
+    width: 74px;
+    height: 74px;
+    border-radius: 22px;
+    font-size: 1.75rem;
+}
+
+/* Dettagli Show Page */
+.nido-detail-box {
+    background-color: #fffdf9;
+    border: 2px solid var(--nido-border);
+    border-radius: 1.15rem;
+    padding: 1.15rem 1.35rem;
+    height: 100%;
+}
+
+.nido-detail-label {
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    font-weight: 800;
+    color: var(--nido-muted);
+    margin-bottom: 0.3rem;
+}
+
+.nido-detail-value {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--nido-text);
+}
+
+/* Tabella Index */
+.nido-table th {
+    background-color: var(--nido-sunny-soft);
+    color: #6b5314;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 0.82rem;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #f0e0b2;
+    padding: 1rem 1.25rem;
+}
+
+.nido-table td {
+    padding: 1rem 1.25rem;
+    vertical-align: middle;
+    border-bottom: 1px solid #f3ece0;
+}
+
+.nido-table tbody tr:hover {
+    background-color: #fffaf0;
+}
+
+/* Footer */
+.nido-footer {
+    margin-top: auto;
+    background-color: #fff9ec;
+    border-top: 2px dashed #eddcb8;
+    padding: 1.35rem 0;
+    color: var(--nido-muted);
+}

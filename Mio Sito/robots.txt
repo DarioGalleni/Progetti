@@ -19,6 +19,7 @@ Disallow: /trav/
 Disallow: /gemma/
 Disallow: /prova/
 Disallow: /ticket/
+Disallow: /nido/
 # Sitemap location
 Sitemap: https://dariux87.it/sitemap.xml
 
